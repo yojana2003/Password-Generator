@@ -1,16 +1,93 @@
-# React + Vite
+# 🔐 Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Password Generator built with **React.js**, **Vite**, and **Tailwind CSS**. This application allows users to generate secure passwords with customizable length, numbers, and special characters. It also provides a one-click copy-to-clipboard feature for convenience.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Generate strong and random passwords
+- Customize password length (6–100 characters)
+- Include or exclude numbers
+- Include or exclude special characters
+- Copy generated password to clipboard
+- Responsive and clean UI
+- Built using React Hooks
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript (ES6+)
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+src/
+│
+├── assets/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## 📸 Preview
+
+A simple password generator interface with:
+- Password display field
+- Copy button
+- Length slider
+- Number toggle
+- Special character toggle
+
+## 📖 React Hooks Used
+
+### useState
+Manages:
+- Password length
+- Number inclusion
+- Character inclusion
+- Generated password
+
+### useCallback
+Optimizes:
+- Password generation function
+- Copy-to-clipboard function
+
+### useEffect
+Automatically generates a new password whenever settings change.
+
+### useRef
+Provides direct access to the password input field for copying text.
+
+## 🔒 Password Generation Logic
+
+- Starts with uppercase and lowercase alphabets.
+- Optionally adds numbers.
+- Optionally adds special characters.
+- Randomly selects characters based on the chosen length.
+- Updates the generated password instantly.
+
+## 🎯 Learning Outcomes
+
+Through this project, I learned:
+
+- React Hooks (useState, useEffect, useCallback, useRef)
+- State Management
+- Event Handling
+- Clipboard API
+- Tailwind CSS Styling
+- Component Optimization
+
+## 🌐 Live Demo
+
+🔗 Live Website: https://password-generator-02b529.netlify.app/
+
+## 👨‍💻 Connect With Me
+
+### GitHub
+🔗 https://github.com/yojana2003?tab=repositories
+
+### LinkedIn
+🔗 https://www.linkedin.com/in/yojana-chaudhari-086924397/
+
